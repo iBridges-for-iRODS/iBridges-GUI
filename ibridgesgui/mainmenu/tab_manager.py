@@ -59,8 +59,8 @@ class TabManager:
             widget = provider(session, app_name, logger)
 
         self.tab_widget.addTab(widget, name)
-        self.update_plugin_menu()
         self.loaded_tabs[name] = widget
+        self.update_plugin_menu()
 
         self.config.save_tabs(list(self.loaded_tabs.keys()))
 
