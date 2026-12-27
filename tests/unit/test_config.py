@@ -143,7 +143,7 @@ def test_save_current_settings(temp_config_dir, temp_irods_dir, monkeypatch):
 
     cfg.save_current_settings(Path("/tmp/env.json"))
 
-    assert fake_conf.servers["/tmp/env.json"]["irodsa_backup"] == "mypw"
+    assert fake_conf.servers[str(Path("/tmp/env.json"))]["irodsa_backup"] == "mypw"
     fake_conf.save.assert_called_once()
 
 
@@ -376,6 +376,7 @@ def test_ensure_log_config_location(temp_config_dir):
 
 def test_ensure_irods_location(tmp_path, monkeypatch):
     monkeypatch.setenv("HOME", str(tmp_path))
+    monkeypatch.setenv("USERPROFILE", str(tmp_path))
     cfg.ensure_irods_location()
     assert (tmp_path / ".irods").exists()
 
