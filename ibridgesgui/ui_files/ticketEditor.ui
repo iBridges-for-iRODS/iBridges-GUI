@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>1000</width>
-    <height>750</height>
+    <height>803</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -46,10 +46,36 @@ QPushButton#home_button, QPushButton#parent_button, QPushButton#refresh_button
 
 QTabWidget#info_tabs
 {
-     background-color: background-color: rgb(211,211,211);
+    background-color: rgb(211,211,211);
 }
 
-</string>
+QCalendarWidget QToolButton#qt_calendar_monthbutton {
+    padding-right: 20px;
+}
+
+QCalendarWidget QToolButton#qt_calendar_monthbutton::menu-indicator {
+    subcontrol-origin: padding;
+    subcontrol-position: right center;
+}
+
+QRadioButton
+{
+    background-color: transparent;
+    spacing: 6px;
+}
+
+QRadioButton::indicator:checked {
+    background: #15a589;
+    border: 2px solid #15a589;
+}
+
+QRadioButton::indicator {
+    width: 14px;
+    height: 14px;
+    border-radius: 7px;
+    border: 2px solid #15a589;
+    background: white;
+}</string>
   </property>
   <layout class="QVBoxLayout" name="verticalLayout_3">
    <item>
@@ -82,7 +108,17 @@ QTabWidget#info_tabs
         </widget>
        </item>
        <item>
-        <widget class="QCalendarWidget" name="expiry_calendar"/>
+        <widget class="QCalendarWidget" name="expiry_calendar">
+         <property name="styleSheet">
+          <string notr="true">QCalendarWidget QToolButton#qt_calendar_monthbutton {
+    padding-right: 20px;
+}
+QCalendarWidget QToolButton#qt_calendar_monthbutton::menu-indicator {
+    subcontrol-origin: padding;
+    subcontrol-position: right center;
+}</string>
+         </property>
+        </widget>
        </item>
        <item>
         <widget class="QCheckBox" name="expiry_checkbox">
