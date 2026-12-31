@@ -35,14 +35,14 @@ def test_upload_paths(manager, patched_config):
     assert manager.get_last_upload_path() == Path("/tmp/upload")
 
     manager.set_last_upload_path(Path("/new/upload"))
-    assert patched_config["last_upload_path"] == "/new/upload"
+    assert patched_config["last_upload_path"] == str(Path("/new/upload"))
 
 
 def test_download_paths(manager, patched_config):
     assert manager.get_last_download_path() == Path("/tmp/download")
 
     manager.set_last_download_path(Path("/new/download"))
-    assert patched_config["last_download_path"] == "/new/download"
+    assert patched_config["last_download_path"] == str(Path("/new/download"))
 
 
 def test_get_prev_settings(manager):

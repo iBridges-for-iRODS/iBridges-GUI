@@ -3,7 +3,7 @@
 ################################################################################
 ## Form generated from reading UI file 'ticketEditor.ui'
 ##
-## Created by: Qt User Interface Compiler version 6.11.0
+## Created by: Qt User Interface Compiler version 6.10.2
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
@@ -25,7 +25,7 @@ class Ui_ticketEditor(object):
     def setupUi(self, ticketEditor):
         if not ticketEditor.objectName():
             ticketEditor.setObjectName(u"ticketEditor")
-        ticketEditor.resize(1000, 750)
+        ticketEditor.resize(1000, 803)
         ticketEditor.setStyleSheet(u"QWidget\n"
 "{\n"
 "    background-color: rgb(211,211,211);\n"
@@ -58,10 +58,37 @@ class Ui_ticketEditor(object):
 "\n"
 "QTabWidget#info_tabs\n"
 "{\n"
-"     background-color: background-color: rgb(211,211,211);\n"
+"    background-color: rgb(211,211,211);\n"
 "}\n"
 "\n"
-"")
+"QCalendarWidget QToolButton#qt_calendar_monthbutton {\n"
+"    padding-right: 20px;\n"
+"}\n"
+"\n"
+"QCalendarWidget QToolButton#qt_calendar_monthbutton::menu-indicator {\n"
+"    subcontrol-origin: padding;\n"
+"    subcontrol-position: right center;\n"
+"}\n"
+"\n"
+"QRadioButton\n"
+"{\n"
+""
+                        "    background-color: transparent;\n"
+"    spacing: 6px;\n"
+"}\n"
+"\n"
+"QRadioButton::indicator:checked {\n"
+"    background: #15a589;\n"
+"    border: 2px solid #15a589;\n"
+"}\n"
+"\n"
+"QRadioButton::indicator {\n"
+"    width: 14px;\n"
+"    height: 14px;\n"
+"    border-radius: 7px;\n"
+"    border: 2px solid #15a589;\n"
+"    background: white;\n"
+"}")
         self.verticalLayout_3 = QVBoxLayout(ticketEditor)
         self.verticalLayout_3.setObjectName(u"verticalLayout_3")
         self.horizontalLayout_2 = QHBoxLayout()
@@ -87,6 +114,13 @@ class Ui_ticketEditor(object):
 
         self.expiry_calendar = QCalendarWidget(ticketEditor)
         self.expiry_calendar.setObjectName(u"expiry_calendar")
+        self.expiry_calendar.setStyleSheet(u"QCalendarWidget QToolButton#qt_calendar_monthbutton {\n"
+"    padding-right: 20px;\n"
+"}\n"
+"QCalendarWidget QToolButton#qt_calendar_monthbutton::menu-indicator {\n"
+"    subcontrol-origin: padding;\n"
+"    subcontrol-position: right center;\n"
+"}")
 
         self.verticalLayout_2.addWidget(self.expiry_calendar)
 
@@ -199,13 +233,13 @@ class Ui_ticketEditor(object):
         self.error_label.setText("")
         self.label.setText(QCoreApplication.translate("ticketEditor", u"Existing Tickets", None))
         ___qtablewidgetitem = self.ticket_table.horizontalHeaderItem(0)
-        ___qtablewidgetitem.setText(QCoreApplication.translate("ticketEditor", u"Ticket", None))
+        ___qtablewidgetitem.setText(QCoreApplication.translate("ticketEditor", u"Ticket", None));
         ___qtablewidgetitem1 = self.ticket_table.horizontalHeaderItem(1)
-        ___qtablewidgetitem1.setText(QCoreApplication.translate("ticketEditor", u"iRODS Path", None))
+        ___qtablewidgetitem1.setText(QCoreApplication.translate("ticketEditor", u"iRODS Path", None));
         ___qtablewidgetitem2 = self.ticket_table.horizontalHeaderItem(2)
-        ___qtablewidgetitem2.setText(QCoreApplication.translate("ticketEditor", u"Expiry Date", None))
+        ___qtablewidgetitem2.setText(QCoreApplication.translate("ticketEditor", u"Expiry Date", None));
         ___qtablewidgetitem3 = self.ticket_table.horizontalHeaderItem(3)
-        ___qtablewidgetitem3.setText(QCoreApplication.translate("ticketEditor", u"Delete", None))
+        ___qtablewidgetitem3.setText(QCoreApplication.translate("ticketEditor", u"Delete", None));
         self.close_button.setText(QCoreApplication.translate("ticketEditor", u"Close", None))
     # retranslateUi
 
